@@ -26,20 +26,20 @@ Lately, I've been combining that analytics background with hands-on **Generative
 ---
  
 ## 🔥 Featured Projects
- 
+
 ### Skills-Based Agentic Workflow
 Designed an agentic workflow integrating a retrieval system over historical query logs, enabling on-demand campaign insights and eliminating repetitive ad-hoc analyst requests.
- 
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-4B8BBE?style=flat-square)
- 
-### LinkedIn Post Generator
-A multi-agent content pipeline built with **Google ADK** and **Gemini** models to draft and refine LinkedIn posts end-to-end.
- 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Google ADK](https://img.shields.io/badge/Google%20ADK-4285F4?style=flat-square&logo=google&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
- 
+
+### Pet Passport MCP Demo
+A local, MCP-based conversational agent for pet-friendly itinerary planning — probes for missing context, persists session state, and queries PostgreSQL and OpenStreetMap through MCP servers.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
 ### Social Media Article Generator
 A LangGraph-based agent workflow that generates social media articles, backed by **PostgreSQL** for state and content storage.
- 
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
  
 ---
